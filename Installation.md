@@ -23,4 +23,5 @@ sudo dd bs=4M if=<iso-file> of=<usb-drive> conv=fdatasync status=progress
 4. Click on the "Flash" button to begin the flashing process.
 
 > While Vigilante Arch can be run from either a USB drive or a virtual machine using hypervisors like `VirtualBox` or `VMware`.
+
 > But we highly recommend using a USB drive for enhanced security. Running the system on a USB drive helps mitigate the risk of potential security vulnerabilities associated with hypervisor logs.
