@@ -25,9 +25,9 @@ While Kali Linux's live system and Tails OS's live system offer powerful tools a
 
 ------
 
-## i3 Keybindings
+# i3 Keybindings
 
-### Window Management
+## Window Management
 
 - **Switch Focus:**
     - `Mod4 + h`: Focus left
@@ -47,14 +47,14 @@ While Kali Linux's live system and Tails OS's live system offer powerful tools a
 - **Toggle Tiling/Floating:**
     - `Mod4 + Shift + space`: Toggle tiling/floating mode
 
-### Workspace Management
+## Workspace Management
 
 - **Switch Workspace:**
     - `Mod4 + <1-10>`: Switch to workspace number
 - **Move Window to Workspace:**
     - `Mod4 + Shift + <1-10>`: Move window to workspace number
 
-### Application Launchers
+## Application Launchers
 
 - **Terminal:**
     - `Mod4 + Return`: Launch terminal (Alacritty)
@@ -65,7 +65,7 @@ While Kali Linux's live system and Tails OS's live system offer powerful tools a
 - **Rofi (File Browser):**
     - `Mod4 + Shift + d`: Launch Rofi file browser
 
-### Miscellaneous
+## Miscellaneous
 
 - **Print**: Take a screenshot using Flameshot (screen capture tool).
 - **$mod+Print**: Open Flameshot GUI for more screenshot options.
@@ -73,9 +73,9 @@ While Kali Linux's live system and Tails OS's live system offer powerful tools a
 - **XF86AudioMute**: Toggle audio mute.
 - **XF86AudioMicMute**: Toggle microphone mute.
 - **XF86MonBrightnessUp/XF86MonBrightnessDown**: Adjust screen brightness.
-### System Actions
+## System Actions
 
 - **Update System & Neovim:**
-    - `Mod4 + u`: Update system and launch Neovim
+    - `Mod4 + u`: Update the system and launch Neovim
 - **Power Menu:**
     - `Mod4 + Shift + p`: Launch power menu (shutdown, restart, etc.)
