@@ -79,3 +79,29 @@ While Kali Linux's live system and Tails OS's live system offer powerful tools a
     - `Mod4 + u`: Update the system and launch Neovim
 - **Power Menu:**
     - `Mod4 + Shift + p`: Launch power menu (shutdown, restart, etc.)
+
+-----
+
+# TMUX Configuration Documentation
+TMUX, a Terminal Multiplexer, streamlines productivity by managing multiple terminal sessions within a single window. It offers efficient session management, custom key bindings for quick navigation, and enhanced terminal organization. With support for mouse interaction, color profile configuration, and auto-renaming windows, TMUX provides a seamless and customizable terminal experience, catering to diverse workflow requirements.
+
+## Keybindings
+- **Prefix Key**: `Ctrl-a`
+- **Send Prefix**: `Ctrl-a a`
+- **End Key**: `End` (sends `Ctrl-e`)
+- **Home Key**: `Home` (sends `Ctrl-a`)
+- **Switch Panes (Alt-keys)**:
+  - `Alt+h`: Select the pane to the left
+  - `Alt+l`: Select the pane to the right
+  - `Alt+k`: Select the pane above
+  - `Alt+j`: Select the pane below
+- **Switch Panes (Alt-arrow keys)**:
+  - `Alt+Right`: Select pane to the right
+  - `Alt+Left`: Select pane to the left
+  - `Alt+Up`: Select pane above
+  - `Alt+Down`: Select the pane below
+- **Mouse Mode**: `Ctrl-b m` (toggle mouse mode)
+- **Window Splitting**:
+  - `Ctrl-b C-h`: Split window vertically
+  - `Ctrl-b C-v`: Split window horizontally
+- **Config Reload**: `Ctrl-b r` (reload `tmux.conf`)
